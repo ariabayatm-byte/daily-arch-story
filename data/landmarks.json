@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "region": "IRAN",
+    "name": "AZADI TOWER",
+    "location": "Tehran, Iran",
+    "meta": "Hossein Amanat · 1971",
+    "wiki_title": "Azadi Tower",
+    "quote": "A monument lasts when geometry remembers the soul of its place."
+  },
+  {
+    "id": 2,
+    "region": "WORLD",
+    "name": "FALLINGWATER",
+    "location": "Pennsylvania, USA",
+    "meta": "Frank Lloyd Wright · 1939",
+    "wiki_title": "Fallingwater",
+    "quote": "Never compete with nature; learn to hover quietly inside it."
+  },
+  {
+    "id": 3,
+    "region": "IRAN",
+    "name": "SHEIKH LOTFOLLAH MOSQUE",
+    "location": "Isfahan, Iran",
+    "meta": "Mohammad Reza Isfahani · 1619",
+    "wiki_title": "Sheikh Lotfollah Mosque",
+    "quote": "Light is the quietest material capable of turning stone into wonder."
+  },
+  {
+    "id": 4,
+    "region": "WORLD",
+    "name": "VILLA SAVOYE",
+    "location": "Poissy, France",
+    "meta": "Le Corbusier · 1931",
+    "wiki_title": "Villa Savoye",
+    "quote": "Clarity is achieved when every line earns the right to exist."
+  },
+  {
+    "id": 5,
+    "region": "IRAN",
+    "name": "TABIAT BRIDGE",
+    "location": "Tehran, Iran",
+    "meta": "Leila Araghian · 2014",
+    "wiki_title": "Tabiat Bridge",
+    "quote": "The best structure does not just connect two edges; it invites you to pause."
+  },
+  {
+    "id": 6,
+    "region": "WORLD",
+    "name": "SAGRADA FAMILIA",
+    "location": "Barcelona, Spain",
+    "meta": "Antoni Gaudi · 1882",
+    "wiki_title": "Sagrada Família",
+    "quote": "Vision requires patience far longer than the season you begin."
+  },
+  {
+    "id": 7,
+    "region": "IRAN",
+    "name": "NASIR AL-MULK MOSQUE",
+    "location": "Shiraz, Iran",
+    "meta": "Qajar Era · 1888",
+    "wiki_title": "Nasir-ol-Molk Mosque",
+    "quote": "Architecture wakes up the moment morning sunlight enters the room."
+  },
+  {
+    "id": 8,
+    "region": "WORLD",
+    "name": "SYDNEY OPERA HOUSE",
+    "location": "Sydney, Australia",
+    "meta": "Jorn Utzon · 1973",
+    "wiki_title": "Sydney Opera House",
+    "quote": "Every unforgettable silhouette begins as a sketch people first doubt."
+  },
+  {
+    "id": 9,
+    "region": "IRAN",
+    "name": "PERSEPOLIS",
+    "location": "Fars, Iran",
+    "meta": "Achaemenid Empire · 515 BCE",
+    "wiki_title": "Persepolis",
+    "quote": "Scale earns respect, yet proportion is what survives the centuries."
+  },
+  {
+    "id": 10,
+    "region": "WORLD",
+    "name": "BARCELONA PAVILION",
+    "location": "Barcelona, Spain",
+    "meta": "Mies van der Rohe · 1929",
+    "wiki_title": "Barcelona Pavilion",
+    "quote": "Less noise in the plan creates more silence in the experience."
+  },
+  {
+    "id": 11,
+    "region": "IRAN",
+    "name": "BORUJERDI HOUSE",
+    "location": "Kashan, Iran",
+    "meta": "Ali Maryam · 1857",
+    "wiki_title": "Borujerdi House",
+    "quote": "True luxury in desert architecture is shaped by shadow and breeze."
+  },
+  {
+    "id": 12,
+    "region": "WORLD",
+    "name": "CHURCH OF THE LIGHT",
+    "location": "Ibaraki, Japan",
+    "meta": "Tadao Ando · 1989",
+    "wiki_title": "Church of the Light",
+    "quote": "Carve carefully from darkness, and a single beam says everything."
+  },
+  {
+    "id": 13,
+    "region": "IRAN",
+    "name": "SHAH MOSQUE",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1629",
+    "wiki_title": "Shah Mosque (Isfahan)",
+    "quote": "Order creates calm; geometry turns devotion into living space."
+  },
+  {
+    "id": 14,
+    "region": "WORLD",
+    "name": "GUGGENHEIM BILBAO",
+    "location": "Bilbao, Spain",
+    "meta": "Frank Gehry · 1997",
+    "wiki_title": "Guggenheim Museum Bilbao",
+    "quote": "One bold building can rewrite the future of an entire city."
+  },
+  {
+    "id": 15,
+    "region": "IRAN",
+    "name": "SI-O-SE-POL",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1602",
+    "wiki_title": "Si-o-se-pol",
+    "quote": "Repetition becomes poetry when rhythm meets reflection on water."
+  },
+  {
+    "id": 16,
+    "region": "WORLD",
+    "name": "PANTHEON",
+    "location": "Rome, Italy",
+    "meta": "Apollodorus of Damascus · 125 CE",
+    "wiki_title": "Pantheon, Rome",
+    "quote": "One honest circle of sky can outshine a thousand ornaments."
+  },
+  {
+    "id": 17,
+    "region": "IRAN",
+    "name": "TABATABAEI HOUSE",
+    "location": "Kashan, Iran",
+    "meta": "Ali Maryam · 1880",
+    "wiki_title": "Tabātabāei House",
+    "quote": "A courtyard teaches a house how to breathe in silence."
+  },
+  {
+    "id": 18,
+    "region": "WORLD",
+    "name": "HEYDAR ALIYEV CENTER",
+    "location": "Baku, Azerbaijan",
+    "meta": "Zaha Hadid · 2012",
+    "wiki_title": "Heydar Aliyev Center",
+    "quote": "Imagination grows the moment you question the necessity of a corner."
+  },
+  {
+    "id": 19,
+    "region": "IRAN",
+    "name": "DOWLAT ABAD GARDEN",
+    "location": "Yazd, Iran",
+    "meta": "Zand Era · 1747",
+    "wiki_title": "Dowlat Abad Garden",
+    "quote": "Before machines cooled rooms, architecture simply listened to the wind."
+  },
+  {
+    "id": 20,
+    "region": "WORLD",
+    "name": "LOUVRE ABU DHABI",
+    "location": "Abu Dhabi, UAE",
+    "meta": "Jean Nouvel · 2017",
+    "wiki_title": "Louvre Abu Dhabi",
+    "quote": "Filter the sun gently, and geometry starts to fall like rain."
+  },
+  {
+    "id": 21,
+    "region": "IRAN",
+    "name": "MAUSOLEUM OF AVICENNA",
+    "location": "Hamadan, Iran",
+    "meta": "Hooshang Seyhoun · 1954",
+    "wiki_title": "Avicenna Mausoleum",
+    "quote": "Modern design deepens when its roots speak to heritage."
+  },
+  {
+    "id": 22,
+    "region": "WORLD",
+    "name": "THERME VALS",
+    "location": "Vals, Switzerland",
+    "meta": "Peter Zumthor · 1996",
+    "wiki_title": "Therme Vals",
+    "quote": "Atmosphere is what stays with you long after you forget the plan."
+  },
+  {
+    "id": 23,
+    "region": "IRAN",
+    "name": "KHAJU BRIDGE",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1650",
+    "wiki_title": "Khaju Bridge",
+    "quote": "Great infrastructure never forgets to offer people a place to gather."
+  },
+  {
+    "id": 24,
+    "region": "WORLD",
+    "name": "SALK INSTITUTE",
+    "location": "La Jolla, USA",
+    "meta": "Louis Kahn · 1965",
+    "wiki_title": "Salk Institute for Biological Studies",
+    "quote": "Frame the horizon with discipline, and space becomes timeless."
+  },
+  {
+    "id": 25,
+    "region": "IRAN",
+    "name": "SOLTANIYEH DOME",
+    "location": "Zanjan, Iran",
+    "meta": "Ilkhanate Era · 1312",
+    "wiki_title": "Soltaniyeh",
+    "quote": "True mastery lifts immense weight until it feels effortless."
+  },
+  {
+    "id": 26,
+    "region": "WORLD",
+    "name": "VILLA TUGENDHAT",
+    "location": "Brno, Czech Republic",
+    "meta": "Mies van der Rohe · 1930",
+    "wiki_title": "Villa Tugendhat",
+    "quote": "When structure frees the wall, living flows naturally toward the view."
+  },
+  {
+    "id": 27,
+    "region": "IRAN",
+    "name": "AMIR CHAKHMAQ COMPLEX",
+    "location": "Yazd, Iran",
+    "meta": "Timurid Era · 15th Century",
+    "wiki_title": "Amir Chakhmaq Complex",
+    "quote": "Depth and shadow give humble earth the weight of sculpture."
+  },
+  {
+    "id": 28,
+    "region": "WORLD",
+    "name": "NOTRE-DAME DU HAUT",
+    "location": "Ronchamp, France",
+    "meta": "Le Corbusier · 1955",
+    "wiki_title": "Ronchamp",
+    "quote": "Discipline prepares the hand, so intuition can shape the roof."
+  },
+  {
+    "id": 29,
+    "region": "IRAN",
+    "name": "ARG-E BAM",
+    "location": "Kerman, Iran",
+    "meta": "Ancient Citadel · 500 BCE",
+    "wiki_title": "Arg-e Bam",
+    "quote": "Earth built with care returns to earth with quiet dignity."
+  },
+  {
+    "id": 30,
+    "region": "WORLD",
+    "name": "GUGGENHEIM MUSEUM",
+    "location": "New York, USA",
+    "meta": "Frank Lloyd Wright · 1959",
+    "wiki_title": "Solomon R. Guggenheim Museum",
+    "quote": "Follow one continuous idea bravely, and movement replaces walls."
+  },
+  {
+    "id": 31,
+    "region": "IRAN",
+    "name": "CHOGHA ZANBIL",
+    "location": "Khuzestan, Iran",
+    "meta": "Elamite Civilization · 1250 BCE",
+    "wiki_title": "Chogha Zanbil",
+    "quote": "Long before glass towers, stacked mass reached purposefully for the sky."
+  },
+  {
+    "id": 32,
+    "region": "WORLD",
+    "name": "FARNSWORTH HOUSE",
+    "location": "Illinois, USA",
+    "meta": "Mies van der Rohe · 1951",
+    "wiki_title": "Farnsworth House",
+    "quote": "Dissolve the boundary cleanly, and every season redesigns the interior."
+  },
+  {
+    "id": 33,
+    "region": "IRAN",
+    "name": "ALI QAPU PALACE",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1597",
+    "wiki_title": "Ali Qapu",
+    "quote": "Elevate the threshold, and a whole square becomes your stage."
+  },
+  {
+    "id": 34,
+    "region": "WORLD",
+    "name": "BOSCO VERTICALE",
+    "location": "Milan, Italy",
+    "meta": "Stefano Boeri · 2014",
+    "wiki_title": "Bosco Verticale",
+    "quote": "The future facade is not merely built; it is cultivated."
+  },
+  {
+    "id": 35,
+    "region": "IRAN",
+    "name": "SHAHZADEH GARDEN",
+    "location": "Mahan, Iran",
+    "meta": "Qajar Era · 1897",
+    "wiki_title": "Shazdeh Garden",
+    "quote": "Against the harshest desert, one careful axis invents paradise."
+  },
+  {
+    "id": 36,
+    "region": "WORLD",
+    "name": "TAJ MAHAL",
+    "location": "Agra, India",
+    "meta": "Ustad Ahmad Lahori · 1648",
+    "wiki_title": "Taj Mahal",
+    "quote": "Symmetry holds memory steady while marble softens with the hour."
+  },
+  {
+    "id": 37,
+    "region": "IRAN",
+    "name": "VANK CATHEDRAL",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1664",
+    "wiki_title": "Vank Cathedral",
+    "quote": "When traditions meet honestly, craft discovers a richer language."
+  },
+  {
+    "id": 38,
+    "region": "WORLD",
+    "name": "JEWISH MUSEUM BERLIN",
+    "location": "Berlin, Germany",
+    "meta": "Daniel Libeskind · 2001",
+    "wiki_title": "Jewish Museum Berlin",
+    "quote": "What is left empty often speaks louder than what is filled."
+  },
+  {
+    "id": 39,
+    "region": "IRAN",
+    "name": "CHEL SOTOUN PALACE",
+    "location": "Isfahan, Iran",
+    "meta": "Safavid Era · 1647",
+    "wiki_title": "Chehel Sotoun",
+    "quote": "Double the poetry of a column by letting still water finish it."
+  },
+  {
+    "id": 40,
+    "region": "WORLD",
+    "name": "POMPIDOU CENTRE",
+    "location": "Paris, France",
+    "meta": "Piano & Rogers · 1977",
+    "wiki_title": "Centre Pompidou",
+    "quote": "Honest structure needs no disguise when courage shapes the logic."
+  },
+  {
+    "id": 41,
+    "region": "IRAN",
+    "name": "MAUSOLEUM OF HAFEZ",
+    "location": "Shiraz, Iran",
+    "meta": "Andre Godard · 1935",
+    "wiki_title": "Tomb of Hafez",
+    "quote": "Good architecture protects the quiet moment between memory and breeze."
+  },
+  {
+    "id": 42,
+    "region": "WORLD",
+    "name": "THE SHARD",
+    "location": "London, UK",
+    "meta": "Renzo Piano · 2012",
+    "wiki_title": "The Shard",
+    "quote": "A tower touches the sky best when its edges dissolve into light."
+  },
+  {
+    "id": 43,
+    "region": "IRAN",
+    "name": "MASULEH VILLAGE",
+    "location": "Gilan, Iran",
+    "meta": "Vernacular Architecture",
+    "wiki_title": "Masuleh",
+    "quote": "Read the slope with humility, and every roof becomes a street."
+  },
+  {
+    "id": 44,
+    "region": "WORLD",
+    "name": "PETRA",
+    "location": "Ma'an, Jordan",
+    "meta": "Nabataean Kingdom · 1st Century",
+    "wiki_title": "Petra",
+    "quote": "Before we learned to stack, we listened to what stone already hid."
+  },
+  {
+    "id": 45,
+    "region": "IRAN",
+    "name": "SULTAN AMIR AHMAD BATHHOUSE",
+    "location": "Kashan, Iran",
+    "meta": "Safavid Era · 16th Century",
+    "wiki_title": "Sultan Amir Ahmad Bathhouse",
+    "quote": "Even the roof can become a sculpted horizon of domes and light."
+  },
+  {
+    "id": 46,
+    "region": "WORLD",
+    "name": "COLOSSEUM",
+    "location": "Rome, Italy",
+    "meta": "Roman Empire · 80 CE",
+    "wiki_title": "Colosseum",
+    "quote": "An honest arch carries both gravity and two thousand years."
+  },
+  {
+    "id": 47,
+    "region": "IRAN",
+    "name": "FIN GARDEN",
+    "location": "Kashan, Iran",
+    "meta": "Safavid Era · 1590",
+    "wiki_title": "Fin Garden",
+    "quote": "Where water flows in measure, harsh climate yields to serenity."
+  },
+  {
+    "id": 48,
+    "region": "WORLD",
+    "name": "BURJ KHALIFA",
+    "location": "Dubai, UAE",
+    "meta": "Adrian Smith · 2010",
+    "wiki_title": "Burj Khalifa",
+    "quote": "Ambitious heights are only possible through humble engineering step by step."
+  },
+  {
+    "id": 49,
+    "region": "IRAN",
+    "name": "KABUD MOSQUE",
+    "location": "Tabriz, Iran",
+    "meta": "Qara Qoyunlu · 1465",
+    "wiki_title": "Blue Mosque, Tabriz",
+    "quote": "Color belongs to structure when it deepens the silence beneath the dome."
+  },
+  {
+    "id": 50,
+    "region": "WORLD",
+    "name": "ACROPOLIS PARTHENON",
+    "location": "Athens, Greece",
+    "meta": "Ictinus & Callicrates · 432 BCE",
+    "wiki_title": "Parthenon",
+    "quote": "Refinement lives in the subtle curve the eye trusts before it measures."
+  },
+  {
+    "id": 51,
+    "region": "IRAN",
+    "name": "SHAH CHERAGH",
+    "location": "Shiraz, Iran",
+    "meta": "Shiraz Heritage",
+    "wiki_title": "Shah Cheragh",
+    "quote": "One spark multiplied by craft turns an interior into a quiet galaxy."
+  },
+  {
+    "id": 52,
+    "region": "WORLD",
+    "name": "OPERA HOUSE OSLO",
+    "location": "Oslo, Norway",
+    "meta": "Snohetta · 2008",
+    "wiki_title": "Oslo Opera House",
+    "quote": "Generous architecture lets the public walk right across its idea."
+  },
+  {
+    "id": 53,
+    "region": "IRAN",
+    "name": "MAUSOLEUM OF CYRUS",
+    "location": "Pasargadae, Iran",
+    "meta": "Achaemenid Empire · 530 BCE",
+    "wiki_title": "Tomb of Cyrus",
+    "quote": "Restraint is the rarest courage when you possess every resource."
+  },
+  {
+    "id": 54,
+    "region": "WORLD",
+    "name": "21ST CENTURY MUSEUM",
+    "location": "Kanazawa, Japan",
+    "meta": "SANAA · 2004",
+    "wiki_title": "21st Century Museum of Contemporary Art, Kanazawa",
+    "quote": "Soft edges dissolve hierarchy and welcome everyone equally."
+  },
+  {
+    "id": 55,
+    "region": "IRAN",
+    "name": "GONBAD-E QABUS",
+    "location": "Golestan, Iran",
+    "meta": "Ziyarid Era · 1006",
+    "wiki_title": "Gonbad-e Qabus (tower)",
+    "quote": "Pure brick and fearless geometry need no explanation across a millennium."
+  },
+  {
+    "id": 56,
+    "region": "WORLD",
+    "name": "KIMBELL ART MUSEUM",
+    "location": "Fort Worth, USA",
+    "meta": "Louis Kahn · 1972",
+    "wiki_title": "Kimbell Art Museum",
+    "quote": "Even concrete learns to whisper when daylight washes across its curve."
+  },
+  {
+    "id": 57,
+    "region": "IRAN",
+    "name": "TEHRAN MUSEUM OF CONTEMPORARY ART",
+    "location": "Tehran, Iran",
+    "meta": "Kamran Diba · 1977",
+    "wiki_title": "Tehran Museum of Contemporary Art",
+    "quote": "Vernacular wisdom translates effortlessly into a contemporary silhouette."
+  },
+  {
+    "id": 58,
+    "region": "WORLD",
+    "name": "MARINA BAY SANDS",
+    "location": "Singapore",
+    "meta": "Moshe Safdie · 2010",
+    "wiki_title": "Marina Bay Sands",
+    "quote": "Fantasy meets reality the exact day bold cantilever becomes ordinary view."
+  },
+  {
+    "id": 59,
+    "region": "IRAN",
+    "name": "NARANJESTAN GARDEN",
+    "location": "Shiraz, Iran",
+    "meta": "Qajar Era · 1886",
+    "wiki_title": "Narenjestan-e Qavam",
+    "quote": "Measure space not only in meters, but in scent, shade, and birdsong."
+  },
+  {
+    "id": 60,
+    "region": "WORLD",
+    "name": "GREAT PYRAMID OF GIZA",
+    "location": "Giza, Egypt",
+    "meta": "Hemiunu · 2560 BCE",
+    "wiki_title": "Great Pyramid of Giza",
+    "quote": "Endurance belongs to forms simple enough to outlast time itself."
+  }
+]
