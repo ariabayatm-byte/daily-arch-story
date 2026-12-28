@@ -1,0 +1,94 @@
+name: Daily Architectural Story
+
+on:
+  schedule:
+    # 05:30 UTC = 09:00 AM Asia/Tehran (UTC+03:30 year-round, no DST)
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Generate image only without publishing to Instagram"
+        required: false
+        type: boolean
+        default: false
+      landmark_id:
+        description: "Optional specific landmark ID (1-60)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-arch-story
+  cancel-in-progress: false
+
+jobs:
+  publish-story:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache architectural fonts
+        uses: actions/cache@v4
+        with:
+          path: fonts
+          key: ibm-plex-fonts-v1
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily story image
+        id: gen
+        env:
+          INPUT_LANDMARK_ID: ${{ inputs.landmark_id }}
+        run: |
+          if [ -n "$INPUT_LANDMARK_ID" ]; then
+            python3 scripts/generate_story.py --landmark-id "$INPUT_LANDMARK_ID" --meta-out /tmp/story_meta.json
+          else
+            python3 scripts/generate_story.py --meta-out /tmp/story_meta.json
+          fi
+          FILENAME=$(python3 -c 'import json; print(json.load(open("/tmp/story_meta.json"))["image_filename"])')
+          echo "filename=$FILENAME" >> "$GITHUB_OUTPUT"
+
+      - name: Commit & push generated image (public URL for Meta)
+        id: push_img
+        run: |
+          git config user.name "a1mehrazi-story-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add published/
+          if git diff --cached --quiet; then
+            echo "No image changes to commit."
+          else
+            git commit -m "chore: generate daily story ${{ steps.gen.outputs.filename }}"
+            git push
+          fi
+          SHA=$(git rev-parse HEAD)
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+
+      - name: Publish story to Instagram
+        if: ${{ inputs.dry_run != true }}
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          IMAGE_URL="https://raw.githubusercontent.com/${{ github.repository }}/${{ steps.push_img.outputs.sha }}/published/${{ steps.gen.outputs.filename }}"
+          python3 scripts/publish_instagram.py --image-url "$IMAGE_URL" --meta /tmp/story_meta.json
+
+      - name: Commit updated rotation state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git add state.json
+          if git diff --cached --quiet; then
+            echo "State unchanged."
+          else
+            git commit -m "chore: advance daily story rotation state"
+            git push
+          fi
