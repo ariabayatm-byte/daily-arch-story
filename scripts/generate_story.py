@@ -246,6 +246,33 @@ def fetch_landmark_photo(landmark: Dict) -> Tuple[Image.Image, str]:
     return img, credit
 
 
+def wrap_balanced_quote(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    font: ImageFont.FreeTypeFont,
+    max_width: int,
+) -> List[str]:
+    """Wrap quote cleanly and avoid single-word orphan lines."""
+    lines = wrap_text(draw, text, font, max_width)
+    if len(lines) == 2 and len(lines[1].split()) == 1:
+        words = text.split()
+        best_split = None
+        best_diff = float("inf")
+        for idx in range(2, len(words) - 1):
+            l1 = " ".join(words[:idx])
+            l2 = " ".join(words[idx:])
+            w1 = draw.textlength(l1, font=font)
+            w2 = draw.textlength(l2, font=font)
+            if w1 <= max_width and w2 <= max_width:
+                diff = abs(w1 - w2)
+                if diff < best_diff:
+                    best_diff = diff
+                    best_split = [l1, l2]
+        if best_split:
+            return best_split
+    return lines
+
+
 def draw_tracked_text(
     draw: ImageDraw.ImageDraw,
     pos: Tuple[float, float],
@@ -257,16 +284,17 @@ def draw_tracked_text(
 ) -> float:
     """Draw text with clean architectural letter-spacing. Returns total width."""
     widths = [draw.textlength(ch, font=font) for ch in text]
-    total_w = sum(widths) + tracking * max(0, len(text) - 1)
+    extra = [0.0 if ch == " " else tracking for ch in text[:-1]]
+    total_w = sum(widths) + sum(extra)
     x, y = pos
     if align == "right":
         x -= total_w
     elif align == "center":
         x -= total_w / 2
     cursor_x = x
-    for ch, w in zip(text, widths):
+    for i, (ch, w) in enumerate(zip(text, widths)):
         draw.text((cursor_x, y), ch, font=font, fill=fill)
-        cursor_x += w + tracking
+        cursor_x += w + (extra[i] if i < len(extra) else 0.0)
     return total_w
 
 
@@ -399,10 +427,10 @@ def render_story(
         draw.text((MARGIN_X, cursor_y), line, font=meta_font, fill=INK_MUTED)
         cursor_y += 33
 
-    # --- Minimal Motivational Quote ---
+    # --- Minimal Motivational Quote (balanced, orphan-free wrapping) ---
     quote_font = load_font(fonts["light"], 32)
     quote_text = f"“{landmark['quote']}”"
-    quote_lines = wrap_text(draw, quote_text, quote_font, CONTENT_W - 20)
+    quote_lines = wrap_balanced_quote(draw, quote_text, quote_font, CONTENT_W - 20)
     footer_rule_y = 1628
     quote_block_h = len(quote_lines) * 44
     # Vertically center quote neatly between meta line and footer divider
@@ -466,6 +494,9 @@ def main() -> int:
         "edition": edition,
         "landmark_id": landmark["id"],
         "landmark_name": landmark["name"],
+        "location": landmark["location"],
+        "meta": landmark["meta"],
+        "quote": landmark["quote"],
         "region": landmark["region"],
         "date_tehran": date_slug,
         "image_filename": filename,
